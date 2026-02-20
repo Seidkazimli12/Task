@@ -4,7 +4,7 @@ databaseChangeLog:
       author: seid
       changes:
         - createTable:
-            tableName: new-user
+            tableName: new_user
             columns:
               - column:
                   name: id
@@ -27,4 +27,4 @@ databaseChangeLog:
               - column:
                   name: created_at
                   type: timestamp
-                  defaultValueComputed: CURREN_TIMESTAMP
+                  defaultValueComputed: CURRENT_TIMESTAMP

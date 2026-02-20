@@ -7,6 +7,8 @@ import com.emlak.demooo.repostiry.AdressRepostiry;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+
 @Service
 @AllArgsConstructor
 public class AdressServices {
@@ -19,8 +21,8 @@ public class AdressServices {
     }
 
     public AdressDto getByid(Integer id){
-        Adress adress = adressRepostiry.getById(id);
-        AdressDto adressDto = adresMapper.toAdressDto(adress);
+        Optional<Adress> adress = adressRepostiry.findById(id);
+        AdressDto adressDto = adresMapper.toAdressDto(adress.get());
 //        adressDto.setAdress(adress.getAdress());
 //        adressDto.setId(adress.getId());
 //        adressDto.setCity(adress.getCity());

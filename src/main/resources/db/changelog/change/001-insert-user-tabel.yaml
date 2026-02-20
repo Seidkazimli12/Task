@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-insert-user-tabel
+      author: seid
+      changes:
+        - insert:
+            tableName: new_user
+            columns:
+              - column:
+                  name: username
+                  value: admin
+              - column:
+                  name: email
+                  value: admin@example.com
