@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/change/001-create-user-tabel.yaml
+
+
+  - include:
+      file: db/changelog/change/001-insert-user-tabel.yaml
+
+
